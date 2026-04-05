@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: #050505;
+  color: #b6fff2;
+  overflow-x: hidden;
+}
+
+/* MATRIX BACKGROUND */
+#matrix {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+}
+
+nav h1 {
+  color: #00ffd5;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #b6fff2;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #00ffd5;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 150px 20px;
+}
+
+.hero h1 {
+  font-size: 65px;
+  color: #00ffd5;
+  text-shadow: 0 0 30px rgba(0,255,213,0.8);
+}
+
+#typing {
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+/* GLASS EFFECT */
+.glass {
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  padding: 40px;
+  margin: 40px;
+  backdrop-filter: blur(10px);
+}
+
+/* SERVICES */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 240px;
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid rgba(0,255,213,0.3);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 30px rgba(0,255,213,0.6);
+}
+
+/* TERMINAL */
+.terminal-box {
+  background: #000;
+  padding: 25px;
+  height: 180px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* BUTTON */
+button {
+  padding: 15px 30px;
+  border-radius: 10px;
+  border: 1px solid #00ffd5;
+  background: transparent;
+  color: #00ffd5;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00ffd5;
+  color: black;
+}
+
+/* FLOATING WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #00ffd5;
+  color: black;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 20px;
+}
+/* CENTER LOGIN */
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* LOGIN BOX */
+.login-box {
+  width: 300px;
+  text-align: center;
+}
+
+.login-box input {
+  width: 90%;
+  margin: 10px;
+  padding: 10px;
+  background: black;
+  border: 1px solid #00ffd5;
+  color: #00ffd5;
+}
+
+/* DASHBOARD */
+.dashboard {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px;
+}
